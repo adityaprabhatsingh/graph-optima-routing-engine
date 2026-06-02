@@ -1,0 +1,35 @@
+# Virtual Environments & Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+backend/.venv/
+
+# Spatial Data Cache (OSMnx cache)
+cache/
+.cache/
+backend/cache/
+
+# Node / React Frontend Dependencies
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.eslintcache
+.parcel-cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment variables (security)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
